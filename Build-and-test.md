@@ -21,7 +21,7 @@ dotnet test OWASP.AntiSamy.sln
 
 ## Supported platforms
 -   .NET Framework 4.6+
--   .NET Core 2.0+
+-   .NET Core 3.1+
 -   .NET Standard 2.0
 -   .NET 5.0
 -   .NET 6.0
