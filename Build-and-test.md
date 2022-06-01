@@ -29,8 +29,8 @@ dotnet test OWASP.AntiSamy.sln
 ## Dependencies
 Core:
 -   AngleSharp (v0.16.1)
--   AngleSharp.Css (v0.16.3)
--   HtmlAgilityPack (v1.11.40)
+-   AngleSharp.Css (v0.16.4)
+-   HtmlAgilityPack (v1.11.42)
 
 Tests:
 -   FluentAssertions (v5.10.3)
