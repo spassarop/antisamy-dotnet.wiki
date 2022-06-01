@@ -1,8 +1,6 @@
 This page explains the purpose of the "directives" in AntiSamy policy files. It contains default values for the main example policy file `antisamy.xml` and for a scenario with no directives (code defaults). Directives supported by AntiSamy .NET may be slightly different than the ones defined in [AntiSamy for Java](https://github.com/nahsra/antisamy/wiki/AntiSamy-Directives).
 | Directive | Type | Default policy value | Default code value |
 | --------- | ---- | --------------| -------------- |
-| **useXHTML** <p> When this feature is on, AntiSamy will parse input as XHTML format as opposed to just regular HTML. | boolean | true | false |
-| **omitXMLDeclaration** <p> When "useXHTML" is turned on, AntiSamy will automatically prepend the XML header. Enabling this feature will tell AntiSamy not to do that. | boolean | true | false | Yes | Yes |
 | **omitDoctypeDeclaration** <p> Enabling this feature will tell AntiSamy to not prepend the `<!DOCTYPE html ...>` initial tag. | boolean | true | false |
 | **formatOutput** <p> Intends to "pretty print" the output, however, it is not supported on AntiSamy .NET so far. | boolean | false| false |
 | **maxInputSize** <p> This directive specifies the maximum size (in bytes) of user input before its validated. | integer | 200K | 100K |
