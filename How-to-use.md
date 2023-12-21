@@ -28,7 +28,7 @@ I don't know of a possible use case for this policy file. If you wanted to allow
 ### 3. Tailoring the policy file
 You may want to deploy OWASP AntiSamy .NET in a default configuration, but it's equally likely that a site may want to have strict, business-driven rules for what users can allow. The discussion that decides the tailoring should also consider attack surface - which grows in relative proportion to the policy file.
 
-When installing from the NuGet package, policy examples are included in your project **but not copied to the output folder by default**. If you decide to use one you can, for example in Visual Studio, select the chosen XML policy file and specify in its properties to be copied if newer or always. The example files are removed along with the package in case it's deleted. 
+**Since v1.2.0 policy examples are NOT included** in your project. One must be manually added and tailored based on the example policies present in this repository. 
 
 You may also want to enable/modify some "directives", which are basically advanced user options. Supported directives are the specified in the [wiki](https://github.com/spassarop/antisamy-dotnet/wiki/AntiSamy-Directives).
 
